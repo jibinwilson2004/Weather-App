@@ -1,0 +1,32 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtualenv
+.venv/
+venv/
+ENV/
+env/
+env.bak/
+templates/.venv/
+
+# IDEs
+.vscode/
+.idea/
+
+# macOS
+.DS_Store
+
+# dotenv
+.env
+
+# byte-compiled / caches
+*.pyc
+
+# Logs
+*.log
+
+# Other
+instance/
+.pytest_cache/
